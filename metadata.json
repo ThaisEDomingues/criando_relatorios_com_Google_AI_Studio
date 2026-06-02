@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard de Auditoria Operacional",
+  "description": "Dashboard analítico sênior integrando performance comercial, clima interno, retenção e correlações avançadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
